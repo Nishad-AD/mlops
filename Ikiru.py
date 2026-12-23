@@ -1,1 +1,0 @@
-print("Ikiru is a masterpiece. Directed by Akira Kurosawa")
